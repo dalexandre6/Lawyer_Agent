@@ -1,0 +1,1 @@
+from embeddings.embedding_policies import generate_embedding
